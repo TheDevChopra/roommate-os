@@ -46,7 +46,7 @@ export default function Settings() {
         <Card style={{borderColor: 'var(--color-pink)'}}>
           <h3 className="mb-2 text-[var(--color-pink)] flex items-center gap-2"><AlertOctagon size={20}/> Danger Zone</h3>
           <p className="text-sm text-muted mb-4">Irreversible actions.</p>
-          <Button variant="outline" color="danger" className="w-full">Leave House</Button>
+          <Button variant="outline" color="pink" className="w-full">Leave House</Button>
         </Card>
       </div>
     </div>

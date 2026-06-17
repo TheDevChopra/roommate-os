@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Search, Plus, AlertTriangle, Snowflake, User, Siren } from 'lucide-react';
+import { Search, Plus, Snowflake, User, Siren } from 'lucide-react';
 import Card from '../components/Card';
 import Button from '../components/Button';
 import Modal from '../components/Modal';
@@ -38,7 +38,7 @@ export default function Fridge() {
           <h1 className="text-3xl">Fridge Tracker</h1>
         </div>
         <div className={styles.headerActions}>
-          <Button variant="outline" color="danger" size="icon" onClick={() => setCrimeModalOpen(true)}>
+          <Button variant="outline" color="pink" size="icon" onClick={() => setCrimeModalOpen(true)}>
             <Siren size={20} />
           </Button>
           <Button variant="primary" color="blue" size="icon">
@@ -104,7 +104,7 @@ export default function Fridge() {
                 <span className="text-mono">3% Probability</span>
               </div>
             </div>
-            <Button variant="primary" color="danger" className={styles.fullBtn}>Interrogate Suspects</Button>
+            <Button variant="primary" color="pink" className={styles.fullBtn}>Interrogate Suspects</Button>
           </Card>
         </div>
       </Modal>

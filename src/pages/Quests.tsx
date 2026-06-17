@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { 
-  Scroll, Plus, Check, Zap, Sparkles, Coins, 
+  Scroll, Plus, Check, Sparkles, Coins, 
   Clock, Skull, Flame, Target, User, Filter 
 } from 'lucide-react';
 import Card from '../components/Card';

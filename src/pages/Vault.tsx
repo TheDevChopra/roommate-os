@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { 
-  Archive, Image as ImageIcon, Plus, Video, Mic, Calendar, 
+  Archive, Image as ImageIcon, Plus, Mic, 
   MessageCircle, Heart, Pin, Search, Filter 
 } from 'lucide-react';
 import Card from '../components/Card';

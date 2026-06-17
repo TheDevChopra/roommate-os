@@ -2,7 +2,6 @@ import { ArrowLeft, Vote, Award } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import Button from '../../components/Button';
 import Card from '../../components/Card';
-import AvatarGroup from '../../components/AvatarGroup';
 import { useGameEngine } from '../../hooks/useGameEngine';
 import styles from './SharedHouse.module.css';
 
