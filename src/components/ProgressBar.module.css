@@ -1,0 +1,53 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.label {
+  color: var(--color-text);
+}
+
+.value {
+  color: var(--color-text-muted);
+}
+
+.track {
+  background-color: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  width: 100%;
+}
+
+.size-sm {
+  height: 8px;
+}
+
+.size-md {
+  height: 16px;
+}
+
+.size-lg {
+  height: 24px;
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.color-default { background-color: var(--color-text); }
+.color-green { background-color: var(--color-green); }
+.color-orange { background-color: var(--color-orange); }
+.color-blue { background-color: var(--color-blue); }
+.color-pink { background-color: var(--color-pink); }
